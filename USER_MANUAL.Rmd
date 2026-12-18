@@ -350,7 +350,7 @@ whatever name you want to give the sample (e.g. the patient's identifier):
 ### Real example
 
 ```bash
-./reanotar.sh annotate -i input/AY0167.vcf.gz -o outputs/AY0167_annotated -s AY0167
+./reanotar.sh annotate -i input/SAMPLE01.vcf.gz -o outputs/SAMPLE01_annotated -s SAMPLE01
 ```
 
 ## 6.2. I have a VCF in hg19/hg37 {#liftover}

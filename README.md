@@ -52,7 +52,7 @@ cd /mnt/f/ReAnote   # or wherever the system mounts the disk
 
 ./reanotar.sh --help                # see all subcommands
 ./reanotar.sh annotate --help       # help for a specific subcommand
-./reanotar.sh annotate -i input/150.vep.annotated.vcf.gz -o outputs/150_annotated -s AY0167
+./reanotar.sh annotate -i input/SAMPLE01.vep.annotated.vcf.gz -o outputs/SAMPLE01_annotated -s SAMPLE01
 ```
 
 ### Subcommands
