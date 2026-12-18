@@ -344,7 +344,7 @@ Help for each subcommand:
   ./reanotar.sh vep --help
 
 Quick example:
-  ./reanotar.sh annotate -i input/150.vep.annotated.vcf.gz -o outputs/150_reannotated -s AY0167
+  ./reanotar.sh annotate -i input/SAMPLE01.vep.annotated.vcf.gz -o outputs/SAMPLE01_reannotated -s SAMPLE01
 
 All subcommands automatically activate the environment they need
 (phase4_env and/or gatk_env) from the tarballs packaged under engine/ — no
@@ -364,7 +364,7 @@ Usage: ./reanotar.sh annotate -i <input_vcf> -o <output_dir> -s <sample_name> [-
   -m   (Optional) Extra INFO fields to keep from the original VCF, comma-separated.
 
 Example:
-  ./reanotar.sh annotate -i input/150.vep.annotated.vcf.gz -o outputs/150_reannotated -s AY0167
+  ./reanotar.sh annotate -i input/SAMPLE01.vep.annotated.vcf.gz -o outputs/SAMPLE01_reannotated -s SAMPLE01
 EOF
 }
 
